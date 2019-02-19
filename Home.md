@@ -2,18 +2,6 @@
 
 Train-A-Wear is a wearable sensor system that connects to Android smartphones through its own application to offer instant feedback for workouts. 
 
-## **CONTENTS**
-1. Effects on health and workouts 
-   1. Workout routine 
-   1. Muscles and Posture
-1. Product
-   1. Accuracy
-   1. Sensor system
-   1. Instructions for use
-1. Feedback application
-   1. Real time characteristics
-
-
 ## Effects on health and workouts
 A study from 2016 shows that conventional wearable systems that offer information on physical activity do not result in more weight loss or influence the amount that people exercise [1]. However, people tend to give more importance to exercise when a personal trainer is involved, giving customised advice on performing workouts and following their progress.
 Understanding the effects of training before beginning a workout program helps plan a routine in advance, based on the desired results.
