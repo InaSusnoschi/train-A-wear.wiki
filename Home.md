@@ -18,6 +18,7 @@ Working the big muscle groups in the body involves high energy expenditure and h
 ## Product
 
 ### Sensor system
+![Inertial Measurement Unit](https://github.com/InaSusnoschi/train-A-wear/blob/master/arm3_1.png)
 
 ### Accuracy
 
