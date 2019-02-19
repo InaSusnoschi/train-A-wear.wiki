@@ -17,9 +17,9 @@ Working the big muscle groups in the body involves high energy expenditure and h
 
 ## Product
 
-# Sensor system
+### Sensor system
 
-# Accuracy
+### Accuracy
 
 
 ## Feedback application
