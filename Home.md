@@ -15,6 +15,12 @@ Working the big muscle groups in the body involves high energy expenditure and h
 
 "Injuries: Common technique errors include squatting with a too wide or narrow stance, weight shifted forward instead of back and bringing hips too low below knee level. These errors can lead to knee injuries. Back injuries may occur when deviating from a natural back arch. Improper bar placement may result in neck or upper back injuries. Excessive squat workouts will strain muscles, tendons and ligaments supporting the knee area. Problems include overstretched ligaments, commonly known as sprains, and overstretched muscles and tendons, commonly known as strains" [2] 
 
+## Product
+
+# Sensor system
+
+# Accuracy
+
 
 ## Feedback application
 Download the Android smartphone application to complement a basic workout routine with a set of customised advice to obtain the best results and avoid injuries.
