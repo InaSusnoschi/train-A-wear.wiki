@@ -18,13 +18,23 @@ Working the big muscle groups in the body involves high energy expenditure and h
 ## Product
 
 ### Sensor system
-![Inertial Measurement Unit](https://github.com/InaSusnoschi/train-A-wear/blob/master/arm3_1.png)
+<p align="center"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/arm3_1.png" alt="train-A-wear setup sketch" /> </p>
+
 
 ### Accuracy
 
 
 ## Feedback application
 Download the Android smartphone application to complement a basic workout routine with a set of customised advice to obtain the best results and avoid injuries.
+<p align="left"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/trainAwear_sketch.jpg" height=300px  alt="train-A-wear setup sketch" /> </p>
+
+## Technical details
+### Raspberry Pie functionalities
+A server on RPI obtains the data from the IMU and processes it in real time. 
+The data is transmitted using [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol) (User Datagram Protocol) protocol. The hardware (sensors) is surveyed once per second (F = 100Hz).
+
+
+### Finite State Machine
 
 ### References
 [1] Jakicic, JM; Davis, KK; Rogers, RJ; King, WC; Marcus, MD; Helsel, D; Rickman, AD; Wahed, AS; Belle, SH (September 20, 2016). "Effect of Wearable Technology Combined With a Lifestyle Intervention on Long-term Weight Loss: The IDEA Randomized Clinical Trial". JAMA. 316 (11): 1161–1171. doi:10.1001/jama.2016.12858. ISSN 0098-7484. PMID 27654602. Among young adults with a BMI between 25 and less than 40, the addition of a wearable technology device to a standard behavioral intervention resulted in less weight loss over 24 months. Devices that monitor and provide feedback on physical activity may not offer an advantage over standard behavioral weight loss approaches.
