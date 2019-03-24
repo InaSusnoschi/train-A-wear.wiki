@@ -9,7 +9,8 @@ Understanding the effects of training before beginning a workout program helps p
 Train-a-wear basic consists of four main exercise forms: squat, plank, bicep curls and leg raises. These can be modified according to instructions provided by the app to target different muscle groups or advance the workouts for better results. Most of the exercises do not require equipment, but users can opt for addition of dumbbells, kettlebells and barbells. 
 
 ### Muscles and Posture
-Working the big muscle groups in the body involves high energy expenditure and has many beneficial effects on your body - from breathing, posture and cardio resistance, all the way to a fit body.
+
+Working the big muscle groups in the body involves high energy expenditure and has many beneficial effects on your body - from breathing, posture and cardio resistance, all the way to a fit body. The movement patterns specific to different exercises include more than one body part, which is why practising them is important to avoid soft tissue injury. Correct mechanics are paramount in getting the most out of your workout and avoiding injuries, with coaches emphasising these elements in strength and conditioning training.
 
 **Squats** 
 
@@ -29,7 +30,7 @@ Download the Android smartphone application to complement a basic workout routin
 <p align="left"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/trainAwear_sketch.jpg" height=300px  alt="train-A-wear setup sketch" /> </p>
 
 ## Technical details
-### Raspberry Pie functionalities
+### Raspberry Pi functionalities
 A server on RPI obtains the data from the IMU and processes it in real time. 
 The data is transmitted using [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol) (User Datagram Protocol) protocol. The hardware (sensors) is surveyed once per second (F = 100Hz).
 
