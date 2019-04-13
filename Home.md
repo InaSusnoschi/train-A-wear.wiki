@@ -6,7 +6,7 @@ Train-A-Wear is a wearable sensor system that connects to Android smartphones th
 A study from 2016 shows that conventional wearable systems that offer information on physical activity do not result in more weight loss or influence the amount that people exercise [1]. However, people tend to give more importance to exercise when a personal trainer is involved, giving customised advice on performing workouts and following their progress.
 Understanding the effects of training before beginning a workout program helps plan a routine in advance, based on the desired results.
 ### Workout routine 
-Train-a-wear basic consists of four main exercise forms: squat, plank, bicep curls and leg raises. These can be modified according to instructions provided by the app to target different muscle groups or advance the workouts for better results. Most of the exercises do not require equipment, but users can opt for addition of dumbbells, kettlebells and barbells. 
+Train-a-wear basic consists of two main exercise forms: squats and planks. These can be modified according to instructions provided by the app to target different muscle groups or advance the workouts for better results. Most of the exercises do not require equipment, but users can opt for addition of dumbbells, kettlebells and barbells. 
 
 ### Muscles and Posture
 
@@ -19,6 +19,12 @@ Working the big muscle groups in the body involves high energy expenditure and h
 ## Product
 
 ### Sensor system
+
+#### Sensors
+The sensors used for the train-A-wear wearable system are LSM9DS1 which have 9 degrees of freedom: 3-axis accelerometer, 3-axis gyroscope and 3-axis magnetometer. 
+#### PCB
+#### Casing
+The sensor system has individually 3D printed cases with the train-A-wear and RaspberyPi logos. Each sensor box encapsulate the battery and sensor board. It comes with a velcro strap which can be adjusted. 
 <p align="center"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/arm3_1.png" alt="train-A-wear setup sketch" /> </p>
 
 
