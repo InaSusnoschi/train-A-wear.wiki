@@ -23,10 +23,14 @@ Train-a-wear basic consists of two main exercise forms: squats and push ups. The
 Download the Android smartphone application to complement a basic workout routine with a set of customised advice to obtain the best results and avoid injuries.
 <p align="left"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/trainAwear_sketch.jpg" height=300px  alt="train-A-wear setup sketch" /> </p>
 
+### Functions
+The app communicates in real time with the sensors to display information about workouts.
+
+
 ## Technical details
 ### Raspberry Pi functionalities
 A server on RPI obtains the data from the IMU and processes it in real time. 
-The data is transmitted using [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol) (User Datagram Protocol) protocol. The hardware (sensors) is surveyed once per second (F = 100Hz).
+The data is transmitted using [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol) (User Datagram Protocol) protocol. The sensors are surveyed 100 times per second (F = 100Hz).
 
 
 ### Finite State Machine
