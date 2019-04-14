@@ -1,17 +1,13 @@
 # train-A-wear wiki page
-<p align="center"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/trainAwear_logo.png" width="290">
+<p align="center"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/Images/trainAwear_logo.png" width="290">
 
-**Train-A-Wear** is a wearable sensor system which connects to Android smartphones through its own application to offer instant feedback for workouts. 
+**Train-A-Wear** is a wearable sensor system which connects to Android smartphones through its own application to offer instant feedback for predefined workouts. 
 
-## Effects on health and workouts
-A study from 2016 shows that conventional wearable systems that offer information on physical activity do not result in more weight loss or influence the amount that people exercise [1]. However, people tend to give more importance to exercise when a personal trainer is involved, giving customised advice on performing workouts and following their progress.
-Understanding the effects of training before beginning a workout program helps plan a routine in advance, based on the desired results.
+
 ### Workout routine 
 Train-a-wear basic consists of two main exercise forms: squats and push ups. These can be modified according to instructions provided by the app to target different muscle groups or advance the workouts for better results. The exercises do not require equipment, but users can opt for addition of dumbbells, kettlebells and barbells. 
 
-### Muscles and Posture
 
-Working the big muscle groups in the body involves high energy expenditure and has many beneficial effects on your body - from breathing, posture and cardio resistance, all the way to a fit body. The movement patterns specific to different exercises include more than one body part, which is why practising them is important to avoid soft tissue injury. Correct mechanics are paramount in getting the most out of your workout and avoiding injuries, with coaches emphasising these elements in strength and conditioning training.
 
 **Squats** 
 
@@ -46,7 +42,6 @@ The data is transmitted using [UDP](https://en.wikipedia.org/wiki/User_Datagram_
 
 ### Useful links
 [Setting up RPI hotspot]( https://thepi.io/how-to-use-your-raspberry-pi-as-a-wireless-access-point/)
-### References
-[1] Jakicic, JM; Davis, KK; Rogers, RJ; King, WC; Marcus, MD; Helsel, D; Rickman, AD; Wahed, AS; Belle, SH (September 20, 2016). "Effect of Wearable Technology Combined With a Lifestyle Intervention on Long-term Weight Loss: The IDEA Randomized Clinical Trial". JAMA. 316 (11): 1161–1171. doi:10.1001/jama.2016.12858. ISSN 0098-7484. PMID 27654602. Among young adults with a BMI between 25 and less than 40, the addition of a wearable technology device to a standard behavioral intervention resulted in less weight loss over 24 months. Devices that monitor and provide feedback on physical activity may not offer an advantage over standard behavioral weight loss approaches.
+
 
 [2][Side effects of Squats, Live Strong](https://www.livestrong.com/article/110115-side-effects-doing-squats/)
