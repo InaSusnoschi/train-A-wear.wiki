@@ -21,5 +21,5 @@ The last week of the project was very successful. More than 770 people have reac
 ## Instagram
 The other very active social media platform is _**train-A-wear**_ Instagram account which has more than 110 followers. The aim of the account is to attract more people who want to use the product or even create the design themselves. Have also established the engineering and technology aspect of our project which would eventually attract bigger technological audience. 
 
-## Contacted 
+## Contacted
 _**train-A-wear**_ has been contacted by several individuals about this product. They have expressed their interest in using the product and have advised us that this would make a great start-up. 
