@@ -14,5 +14,6 @@ Train-A-wear met with Glasgow University Weightlifting Club at one of their trai
 Train-A-wear Facebook page was one of the most interactive platforms for the project. From the time it was first created in January, more than 130 people have followed the progress and have engaged with the posts uploaded.  
   
 ### Reached people
+The last week of the project was very successful. More than 770 people have reacted to the posts by either liking, sharing or commenting them. The audience attracted towards train-A-wear wearable system is more than 13,500 people who have organically visited the published content. 
 
 ## Instagram
