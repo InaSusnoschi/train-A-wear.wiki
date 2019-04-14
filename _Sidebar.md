@@ -8,3 +8,4 @@
    1. Instructions for use
 1. [Feedback application](https://github.com/InaSusnoschi/train-A-wear/wiki#feedback-application)
    1. Real time characteristics
+1. [Publicity on social media] (https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media)
