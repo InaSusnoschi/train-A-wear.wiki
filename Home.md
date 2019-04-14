@@ -1,12 +1,13 @@
-# train-A-wear
+# train-A-wear wiki page
+<p align="center"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/trainAwear_logo.png" width="290">
 
-Train-A-Wear is a wearable sensor system that connects to Android smartphones through its own application to offer instant feedback for workouts. 
+**Train-A-Wear** is a wearable sensor system which connects to Android smartphones through its own application to offer instant feedback for workouts. 
 
 ## Effects on health and workouts
 A study from 2016 shows that conventional wearable systems that offer information on physical activity do not result in more weight loss or influence the amount that people exercise [1]. However, people tend to give more importance to exercise when a personal trainer is involved, giving customised advice on performing workouts and following their progress.
 Understanding the effects of training before beginning a workout program helps plan a routine in advance, based on the desired results.
 ### Workout routine 
-Train-a-wear basic consists of two main exercise forms: squats and planks. These can be modified according to instructions provided by the app to target different muscle groups or advance the workouts for better results. Most of the exercises do not require equipment, but users can opt for addition of dumbbells, kettlebells and barbells. 
+Train-a-wear basic consists of two main exercise forms: squats and push ups. These can be modified according to instructions provided by the app to target different muscle groups or advance the workouts for better results. The exercises do not require equipment, but users can opt for addition of dumbbells, kettlebells and barbells. 
 
 ### Muscles and Posture
 
