@@ -1,7 +1,8 @@
 ## **CONTENTS**
-1. [Effects on health and workouts](https://github.com/InaSusnoschi/train-A-wear/wiki#effects-on-health-and-workouts)
-   *  Workout routine 
-   *  Muscles and Posture
+1. [Home](https://github.com/InaSusnoschi/train-A-wear/wiki)
+1. [About the project](https://github.com/InaSusnoschi/train-A-wear/wiki/About-the-project)
+   *  [Mission](https://github.com/InaSusnoschi/train-A-wear/wiki/About-the-project#train-a-wear-mission) 
+   *  [Importance](https://github.com/InaSusnoschi/train-A-wear/wiki/About-the-project#why-is-exercising-correctly-important)
 1. [Product](https://github.com/InaSusnoschi/train-A-wear/wiki#product)
    *  Sensor system
    *  Accuracy
