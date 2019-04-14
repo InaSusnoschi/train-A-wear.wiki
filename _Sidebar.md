@@ -4,7 +4,8 @@
    *  [Mission](https://github.com/InaSusnoschi/train-A-wear/wiki/About-the-project#train-a-wear-mission) 
    *  [Importance](https://github.com/InaSusnoschi/train-A-wear/wiki/About-the-project#why-is-exercising-correctly-important)
 1. [Product](https://github.com/InaSusnoschi/train-A-wear/wiki/Product)
-   *  Sensor system
+   *  [Hardware system](https://github.com/InaSusnoschi/train-A-wear/wiki/Hardware-system)
+   * [Mobile application](https://github.com/InaSusnoschi/train-A-wear/wiki/Mobile-application)
    *  Accuracy
    * Instructions for use
 1. [Feedback application](https://github.com/InaSusnoschi/train-A-wear/wiki#feedback-application)
