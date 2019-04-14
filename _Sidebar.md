@@ -9,3 +9,5 @@
 1. [Feedback application](https://github.com/InaSusnoschi/train-A-wear/wiki#feedback-application)
    1. Real time characteristics
 2. [Publicity on social media](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media)
+   1. [Overview](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media#overview)
+   1. [Milestones](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media#milestones-in-train-a-wear-promotion-campaign)
