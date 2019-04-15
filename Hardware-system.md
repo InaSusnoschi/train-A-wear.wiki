@@ -2,7 +2,10 @@
 
 ## Sensors
 The sensors used for the train-A-wear wearable system are [LSM9DS1](https://www.st.com/resource/en/datasheet/DM00103319.pdf) which have 9 degrees of freedom: 3-axis accelerometer, 3-axis gyroscope and 3-axis magnetometer. This provides with the 
+
 ## PCB
+The PCB has been designed for a standard double-sided fabrication. Sufficient spacing between components has been allowed for the ease of soldering components by hand. In addition, there are two possible setups for our sensors. Version 1.07A uses ESP-WROOM-02 for processing. Version 1.07B uses ESP-12 instead. You can decide which one to use depending on your available resources.
+
 
 ## Casing
 The sensor system has individually 3D printed cases with the train-A-wear and RaspberyPi logos. Each sensor box encapsulate the battery and sensor board. It comes with a velcro strap which can be adjusted. 
