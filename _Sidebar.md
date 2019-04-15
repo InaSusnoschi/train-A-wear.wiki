@@ -7,7 +7,7 @@
    *  [Hardware system](https://github.com/InaSusnoschi/train-A-wear/wiki/Hardware-system)
    * [Mobile application](https://github.com/InaSusnoschi/train-A-wear/wiki/Mobile-application)
    *  Accuracy
-   * Instructions for use
+   * [Instructions for use](https://github.com/InaSusnoschi/train-A-wear/wiki/Instructions-for-use)
 1. [Feedback application](https://github.com/InaSusnoschi/train-A-wear/wiki#feedback-application)
    * Real time characteristics
 2. [Publicity on social media](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media)
