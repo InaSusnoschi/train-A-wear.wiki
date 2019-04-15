@@ -23,3 +23,6 @@ The other very active social media platform is _**train-A-wear**_ Instagram acco
 
 ## Contacted
 _**train-A-wear**_ has been contacted by several individuals about this product. They have expressed their interest in using the product and have advised us that this would make a great start-up. 
+
+## Graphics
+<p align="center"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/collage1train.jpg" height=300px width=300px alt="train-A-wear logo" /> </p>
