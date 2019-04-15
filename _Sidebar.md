@@ -6,10 +6,10 @@
 1. [Product](https://github.com/InaSusnoschi/train-A-wear/wiki/Product)
    *  [Hardware system](https://github.com/InaSusnoschi/train-A-wear/wiki/Hardware-system)
    * [Mobile application](https://github.com/InaSusnoschi/train-A-wear/wiki/Mobile-application)
-   *  Accuracy
    * [Instructions for use](https://github.com/InaSusnoschi/train-A-wear/wiki/Instructions-for-use)
-1. [Feedback application](https://github.com/InaSusnoschi/train-A-wear/wiki#feedback-application)
-   * Real time characteristics
+1. [Feedback application](https://github.com/InaSusnoschi/train-A-wear/wiki/Feedback-application)
+   * [Real time characteristics](https://github.com/InaSusnoschi/train-A-wear/wiki/Feedback-application#real-time-characteristics)
+1. [Technical details](https://github.com/InaSusnoschi/train-A-wear/wiki/Technical-details)
 2. [Publicity on social media](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media)
    * [Overview](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media#overview)
    * [Milestones](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media#milestones-in-train-a-wear-promotion-campaign)
