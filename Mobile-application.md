@@ -18,6 +18,7 @@ The data received by the app has the form of an integer number between 0 and 10.
 * _Classic_ 
 * _Plié (sumo)_
 * _Weight_
+
 Squats work the biggest muscle group of the legs: the quadriceps. The three types are demonstrated using step by step photos in a Carousel view that indicate the correct form, including knee orientation and back bending. This type of exercise was chosen for its efficiency in increasing the heart rate and its versatility, but also due to the fact that beginners often display defects that greatly minimise the benefits of the exercise and overload the knee ligaments and put strain on the back muscles. The lower back has to be maintained straight throughout the exercise, for this reason, the application monitors the lower back roll. Lack of strength in outer thigh muscles lead the knees to cave in, therefore sensors on the knees let the user know when they need to control their leg position.
 
 ### Biceps curls
@@ -30,6 +31,14 @@ The core conditioning exercises rely on the weight being placed forward, while t
 This section is intended to store one week's worth of data and display the average workout time and 
 
 ## Help
+### Faulty system
+The user is directed to the train-A-wear logging form where they can describe what fault they experience and receive directions from the team.
+
+### Donning and doffing
+General instructions on how to fix the sensors to the body and link to the web page that contains advice and instructions.
+
+### Health and lifestyle
+Useful links for advice on workouts, healthy eating and routines.
 
 ##
 <p align="left"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/Images/trainAwear_sketch.jpg" height=300px alt="train-A-wear setup sketch" /> </p>
