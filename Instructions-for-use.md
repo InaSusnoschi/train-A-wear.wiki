@@ -1,4 +1,4 @@
-###Securely fasten the sensor systems around the corresponding parts.
+### Securely fasten the sensor systems around the corresponding parts.
 #### For squats:
 * Sensor 1: secured horizontally to the back with train-A-wear logo able to be clearly seen from behind
 * Sensor 2 and 3: secured horizontally just below each of the knees and facing outwards (right and left respectively)
