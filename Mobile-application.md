@@ -17,7 +17,7 @@ _Plié (sumo)_
 
 _Weight_
 
-
+<p align="left"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/Images/trainAwear_sketch.jpg" height=300px alt="train-A-wear setup sketch" /> </p>
 ##
 
 ### Disclaimer
