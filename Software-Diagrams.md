@@ -1,4 +1,3 @@
-Timing diagram of connections between components
 
 The following diagram show the communication steps between phone application, server and sensor that take place after starting each one of them and the user selecting an exercise and then stopping it.
 
