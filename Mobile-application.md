@@ -1,12 +1,13 @@
-## train-A-wear Android application overview
+# train-A-wear Android application overview
 ### Real time feedback on the Android app screen, as well as advice and instructions on exercises
 The train-A-wear app works just like a personal trainer, taking information about your posture and displaying whether the form is correct and how to improve defects.
 
 ## User interface
-The interface enables the user to input their details, start a new exercise, access a _Help_ section and monitor their progress in terms of amount of time working out. The Main Activity display contains four buttons for each of the above mentioned features: Setup, Workout, Progress and Help. Quick links to train-A-wear social media pages are located at the bottom of the screen.
+The interface enables the user to input their details, start a new exercise, access a _Help_ section and monitor their progress in terms of amount of time working out. The Main Activity display contains four buttons for each of the above mentioned features: Setup, Workout, Progress and Help. Quick links to train-A-wear social media pages are located at the bottom of the screen. All the buttons are large and have descriptive titles, to make the app accessible for a wide range of users.
 
 ## Setup
 By providing their age, height and weight, the users allow train-A-wear to learn more about its target market in order to develop even more custom workouts. In addition, it serves as a safety precaution, since certain movements are not recommended for the elderly or overweight/obese population.
+The Edit text fields contain hints on the units accepted by the app, e.g. height in cm.
 
 ## Workouts
 The three principal exercises monitored on train-A-wear are squats, bicep curls and plank/push ups. Every exercise page indicates the approximate number of calories expended. Every workout activity contains images showing the correct form, a _START/STOP_ button and a _Wear it & go_ button. The feedback is displayed in real time in a text view below the two buttons. Upon entering a workout activity, the application sends a handshake message to the local network and waits for the Raspberry Pi handshake in order to start receiving processed data. The START button gives RPI the go ahead to begin continuous data streaming, while the STOP ends data streaming.
@@ -37,10 +38,14 @@ The user is directed to the train-A-wear logging form where they can describe wh
 ### Donning and doffing
 General instructions on how to fix the sensors to the body and link to the web page that contains advice and instructions.
 
+### Stretching
+A gallery offering visuals of the best stretches before and after a workout.
+
 ### Health and lifestyle
 Useful links for advice on workouts, healthy eating and routines.
 
 ##
 <p align="left"> <img src="https://github.com/InaSusnoschi/train-A-wear/blob/master/Images/trainAwear_sketch.jpg" height=300px alt="train-A-wear setup sketch" /> </p>
+
 ### Disclaimer
-The train-A-wear system is not intended as a medical device. If you experience injury during your workout, do consult a medic. The system complements, but does not substitute a healthy diet and an active lifestyle.
+The train-A-wear system is not intended as a medical device. If you experience injury during your workout, please consult a medic. Using the train-A-wear setup complements, but does not substitute a healthy diet and an active lifestyle.
