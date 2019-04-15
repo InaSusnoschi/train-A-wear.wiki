@@ -13,4 +13,4 @@
 2. [Publicity on social media](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media)
    * [Overview](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media#overview)
    * [Milestones](https://github.com/InaSusnoschi/train-A-wear/wiki/Publicity-on-social-media#milestones-in-train-a-wear-promotion-campaign)
-1. [Team](https://github.com/InaSusnoschi/train-A-wear/wiki/Contributor-team)
+1. [Team](https://github.com/InaSusnoschi/train-A-wear/wiki/Developers-team)
