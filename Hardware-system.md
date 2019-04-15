@@ -6,3 +6,5 @@ The sensors used for the train-A-wear wearable system are [LSM9DS1](https://www.
 
 ## Casing
 The sensor system has individually 3D printed cases with the train-A-wear and RaspberyPi logos. Each sensor box encapsulate the battery and sensor board. It comes with a velcro strap which can be adjusted. 
+
+![](https://github.com/InaSusnoschi/train-A-wear/blob/master/Images/CAD_video.gif)
